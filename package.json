@@ -12,5 +12,12 @@
   "devDependencies": {
     "eslint": "^10.6.0",
     "prettier": "^3.9.4"
+  },
+  "dependencies": {
+    "@langchain/community": "^1.1.29",
+    "dotenv": "^17.4.2",
+    "fastify": "^5.10.0",
+    "langchain": "^1.5.2",
+    "pdfjs-dist": "^6.1.200"
   }
 }
