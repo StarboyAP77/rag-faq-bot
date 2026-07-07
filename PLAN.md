@@ -33,12 +33,12 @@ Each phase includes specific tasks, dependencies, and acceptance criteria to ens
 - [x] Initialize git repository
 
 ### Phase 1.2: Core Dependencies
-- [ ] Install Fastify (`npm install fastify`)
-- [ ] Install LangChain core (`npm install langchain`)
-- [ ] Install LangChain community (`npm install @langchain/community`)
-- [ ] Install pdfjs-dist for PDF processing (`npm install pdfjs-dist`)
-- [ ] Install dotenv for environment variables (`npm install dotenv`)
-- [ ] Install Pino logger (comes with Fastify)
+- [x] Install Fastify (`npm install fastify`)
+- [x] Install LangChain core (`npm install langchain`)
+- [x] Install LangChain community (`npm install @langchain/community`)
+- [x] Install pdfjs-dist for PDF processing (`npm install pdfjs-dist`)
+- [x] Install dotenv for environment variables (`npm install dotenv`)
+- [x] Install Pino logger (comes with Fastify)
 
 ### Phase 1.3: Configuration & Setup
 - [ ] Create `src/config.js` for environment variable management
@@ -71,7 +71,9 @@ Each phase includes specific tasks, dependencies, and acceptance criteria to ens
 - [ ] Include proper authentication header management
 
 ### Phase 1.7: RAG Pipeline Orchestration
-- [ ] Implement `src/ragPipeline.js` to coordinate:
+- [ ] Implement `src/ragPipeline.js] to coordinate:
+  - Query embedding generation
+  - [ ] Implement `src/ragPipeline.js` to coordinate:
   - Query embedding generation
   - Context retrieval from vector store
   - Prompt construction with context
@@ -370,7 +372,7 @@ A phase is considered "Done" when:
 ```
 MVP 1: Single-Turn Q&A (JavaScript)
 - [x] Project Foundation
-- [ ] Core Dependencies
+- [x] Core Dependencies
 - [ ] Configuration & Setup
 - [ ] PDF Processing Pipeline
 - [ ] Vector Store (In-Memory)
@@ -405,7 +407,7 @@ MVP 2: Multi-Turn Conversation & Production
 ---
 
 **Last Updated**: July 7, 2026  
-**Current Phase**: MVP 1 Project Foundation (Complete)  
-**Next Step**: Begin Core Dependencies installation  
+**Current Phase**: MVP 1 Core Dependencies (Complete)  
+**Next Step**: Begin Configuration & Setup  
 
 *Update this file as work progresses to reflect the current state of implementation.*
