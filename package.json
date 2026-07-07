@@ -1,0 +1,16 @@
+{
+  "name": "rag-faq-bot",
+  "version": "1.0.0",
+  "description": "A Retrieval-Augmented Generation (RAG) system for answering frequently asked questions based on the ISO IT PDF document (international standards for IT and cybersecurity). This project uses Node.js, Fastify, LangChain, and NVIDIA NIM free model endpoints to provide accurate, context-aware answers.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "eslint": "^10.6.0",
+    "prettier": "^3.9.4"
+  }
+}
